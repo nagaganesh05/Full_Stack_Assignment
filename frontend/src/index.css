@@ -1,0 +1,56 @@
+body {
+  background: #f4f7fc;
+}
+.card {
+  border: none;
+  border-radius: 15px;
+}
+
+.table {
+  background: white;
+}
+
+.table th {
+  text-align: center;
+}
+
+.table td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+h3 {
+  font-weight: bold;
+}
+
+.shadow {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.modal-content {
+  border-radius: 15px;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+.dashboard-card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2) !important;
+}
+
+.dashboard-card h6 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.dashboard-card h2 {
+  font-weight: bold;
+}
