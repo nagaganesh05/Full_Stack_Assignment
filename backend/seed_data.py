@@ -3,9 +3,6 @@ from db import get_connection
 conn = get_connection()
 cursor = conn.cursor()
 
-# -----------------------
-# MENUS
-# -----------------------
 
 menus = [
     (1, "Food"),
@@ -17,9 +14,6 @@ cursor.executemany(
     menus
 )
 
-# -----------------------
-# CATEGORIES
-# -----------------------
 
 categories = [
     (1, "Starters", 1),
@@ -34,9 +28,7 @@ cursor.executemany(
     categories
 )
 
-# -----------------------
-# ITEMS
-# -----------------------
+
 
 items = [
 
